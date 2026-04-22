@@ -1,0 +1,29 @@
+{
+  "experiment_id": "19",
+  "model": {
+    "gnn": {
+      "num_layer": 3,
+      "drop_ratio": 0.2,
+      "conv_dim": 100,
+      "gnn_type": "NNConv",
+      "jk": "last",
+      "graph_pooling": "attention",
+      "neurons_message": 64
+    },
+    "mlp": {
+      "layers": 4,
+      "dims": [
+        128,
+        128,
+        128,
+        1
+      ]
+    }
+  },
+  "training": {
+    "epochs": 100,
+    "early_stopping_patience": 20,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05
+  }
+}

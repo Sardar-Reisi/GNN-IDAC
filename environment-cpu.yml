@@ -1,0 +1,23 @@
+# CPU-only version.
+name: CHE500-CPU
+channels:
+  - pytorch
+  - pyg
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.21.0
+  - pandas>=1.3.0
+  - matplotlib>=3.5.0
+  - scikit-learn>=1.0.0
+  - pytorch::pytorch
+  - pytorch::pytorch-cpu
+  - pytorch::torchvision
+  - pytorch::torchaudio
+  - pytorch::pytorch-geometric
+  - rdkit=2022.09.0
+  - tqdm>=4.62.0
+  - pip
+  - pip:
+    - torch-geometric>=2.3.0

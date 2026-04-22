@@ -1,0 +1,20 @@
+# For AMD GPU support with ROCm
+name: CHE500-AMD
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - rdkit
+  - tqdm
+  - pip
+  - pip:
+    - torch>=2.0.0
+    - torchvision
+    - torchaudio
+    - torch-geometric>=2.3.0
+    - rocm-libs
